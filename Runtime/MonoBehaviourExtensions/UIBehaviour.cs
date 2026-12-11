@@ -37,8 +37,6 @@ namespace BioluminescentGames.Utils.MonoBehaviourExtensions
 
         private Sequence _currentTween;
 
-        private bool _visibleState = true; // The state of the object excluding its animations
-
         /// <summary>
         /// Animate the UI showing/hiding.
         /// NOTE: This does NOT change the GameObject's active state!
@@ -61,6 +59,8 @@ namespace BioluminescentGames.Utils.MonoBehaviourExtensions
             return sequence;
         }
 #endif
+
+        private bool _visibleState = true; // The state of the object excluding its animations
 
         /// <summary>
         /// Shows the UI
@@ -241,8 +241,6 @@ namespace BioluminescentGames.Utils.MonoBehaviourExtensions
 
         private Sequence _currentTween;
 
-        private bool _visibleState = true; // The state of the object excluding its animations
-
         /// <summary>
         /// Animate the UI showing/hiding.
         /// NOTE: This does NOT change the GameObject's active state!
@@ -265,6 +263,8 @@ namespace BioluminescentGames.Utils.MonoBehaviourExtensions
             return sequence;
         }
 #endif
+
+        private bool _visibleState = true; // The state of the object excluding its animations
 
         /// <summary>
         /// Shows the UI
