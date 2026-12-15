@@ -116,15 +116,6 @@ namespace BioluminescentGames.Utils.Systems.UpdateSystem
             });
         }
 
-#if UNITY_EDITOR
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        private static void ResetState()
-        {
-            Instance = null;
-            HasInstance = false;
-        }
-#endif
-
         protected override void OnCreate()
         {
             Instance = this;
